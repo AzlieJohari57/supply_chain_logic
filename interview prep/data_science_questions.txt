@@ -1,0 +1,427 @@
+hi goodafternoon Adeel, 
+
+firstly i want to say thank you for giving me the oppurtunity to intv for this role, 
+
+I’m a recent graduate with a First Class Honours Bachelor’s degree in Computer Science.
+
+I previously interned as a data scientist under the Supply Chain Nerve Center, led by Adeel. During the internship, I had the chance to contribute to a couple of value cases — 
+mainly focused on global maritime carrier performance and rebooking visibility.
+
+For the carrier performance case, I worked closely with Adzreen on 
+rebuilding the entire ETL pipeline using Spark in Databricks, 
+and also redesigned the Power BI dashboard to improve latency issues.
+
+For rebooking visibility, I supported Victoria in restructuring the pipeline using Spark to
+ improve the  overall etl pipeline flow.
+
+Outside of these 2 main topics, I was also exposed to Means of Transport (MOT) optimization.
+ While I didn’t contribute directly, Priyesh walked me through his EDA pipeline and helped
+  me understand how switching between FCL and LCL 
+  can uncover cost-saving opportunities through data analysis.
+
+
+sncn? 
+
+- The SCNC team is responsible for developing and prototyping innovative supply chain processes to support BASF in optimizing business operations within APTC.
+
+
+
+data science questions 
+==================================
+
+1) What is the difference between supervised and unsupervised learning?
+
+- supervised is when an ML model is trained on label data. e.g classfication model 
+- Like learning with a teacher who gives you questions and answers.
+
+- unsupervised is when the ML model is trained on unlabel data,
+
+- Like exploring a puzzle without instructions. find structure or patterns on its own rather being told what is what. 
+
+
+combine this two 
+Unsupervised models can discover hidden patterns, which supervised models can then learn from more effectively.
+
+2) What is overfitting in machine learning? 
+
+- Overfitting happens when a model learns the training data too well,, instead of the actual underlying trends
+- an example, is when a student memorizes 100 questions from past exams. On the upcoming exam, getting new questions, he can’t answer — because he  didn’t learn the concepts, only memorizing past year questions.
+
+3) What is the purpose of train-test split? 
+
+- To evaluate how a model generalizes to unseen data
+
+
+supply chain questions 
+==================================
+
+
+1) what is lead time? 
+
+- between placing an order and receiving the goods. 
+
+2) What’s the goal of supply chain analytics? 
+
+- To reduce costs, improve delivery speed, and predict problems before they happen. 
+
+3)  supply chain? 
+
+- network of resources, people, processes,  involved in producing and delivering a product to the customer. 
+
+4) main components of a supply chain? 
+
+- Suppliers, manufacturers, warehouses, distribution centers, retailers, and customers. 
+
+
+
+databricks
+====================================
+
+- Databricks is a cloud-based platform for WORKING WITH with big data and machine learning.
+- build in apache spark for large scale data manipulation. 
+
+- spark is library that allows us to distribute process across multiple machines 
+
+Azure Data Lake Storage Gen2 
+====================================
+
+- cloud based storage to sstore huge amount of data, 
+- build on top of blob storage, 
+- Supports file system hierarchy (folders/files) 
+- integrated with spark for fast data manipulation 
+
+blob storage  
+====================================
+
+- Simple cloud file storage system for general use
+
+SQL 
+===================================
+
+- Language for manipulating relational Database 
+- PK - column that shows unique data in each row of a  table. -> - to distinguish between each row and ensure no duplication 
+- FK - A column that refers to the primary key in another table. -> Create a link between two tables
+
+ -> Create a link between two tables
+
+JOIN
+=========
+- inner - data exist in both tables 
+- left join - keeps all data from the left and add mathing data from the right
+
+index
+=========
+
+- create table of contents of the specific data, allowing faster query.
+
+sql queries 
+============= 
+
+
+Missing data
+=============
+
+- check root cause in SAP -> validate it to ensure whether the data exist correcly.
+- check in the pipeline -> check if the ETL process was ingested correctly, and if  the right transformation/aggregation was done. 
+- handling - if error occurs in the pipeline, patch up with the correct code, then escalate to the topic owner
+
+Ensure data integrity in your ETL pipelines?
+==============================================
+
+- Apply validation rules (e.g., not null, data types, expected value ranges) during ingestion or transformation.
+
+
+Delta lake
+============= 
+
+- Delta Lake is a storage layer on top of data lakes (like ADLS Gen2 or S3) that gives reliability to your data by adding ACID transactions, versioning, and schema enforcement. 
+- stores data in Parquet 
+- stored in ADLS, S3, or other cloud storage
+
+Azure Data Lake Storage (ADLS Gen2)
+====================================
+
+- Cloud storage platform (raw storage)
+- Stores large volumes of files (any format)(CSV, JSON, images, Delta, etc.)
+
+
+parquet - A column-based file format used to store large data efficiently.
+
+
+
+
+QUESTIONS
+===============================
+
+
+1) is this role opening because of the expanding or replacement? 
+
+2) How closely does the analytics team collaborate with data engineering or data science teams at Foodpanda?
+
+2) Could you share more about the analytics team’s size and how it’s structured within the organization?
+
+3) How would you describe Foodpanda’s work culture, especially in terms of collaboration across teams and regions?
+
+5 ) What does the recruitment process look like after this interview, and what’s the typical timeline?
+
+GENERAL INTV 
+=================================================================
+
+I’m a recent fresh graduate with a Bachelor’s degree in Computer Science from,  Universiti Teknologi MARA where i earned first class honours 
+
+I have background experience interning as a data scientist at BASF and as a Fullstack developer at the makeover guys. 
+
+my recent recent Data scientist role, ive work under BASF global supply chain nerve center team, 
+
+where i mainly focus on building end-to-end ETL pipelines and optimized their supply chain data workflows in PySpark and using Power to build interativve dashboard, which have lead to 
+30% cost reduction, improved data accuracy, and reduced latency.
+
+previous to this, interning as a fullstack dev, i build web applications in code igniter, main focus on scalling backend REst APi by 30%. 
+
+right I’m looking for a role towards data and ai engineering field,  
+
+
+
+==============================================================================================================================================================================================
+
+
+intro 
+-----------------
+
+I’m a recent fresh graduate with a Bachelor’s degree in Computer Science from,  Universiti Teknologi MARA where i earned first class honours 
+
+I have background experience as a data scientist intern at BASF and as a Fullstack developer at the makeover guys. 
+
+my recent recent Data scientist role, ive work under BASF global supply chain nerve center team, 
+
+where i mainly focus on building end-to-end ETL pipelines and optimized their supply chain data workflows in PySpark 
+and using Power to build interativve dashboard, which have lead to 
+30% cost reduction, improved data accuracy, and reduced latency.
+
+previous to this, interning as a fullstack dev, i build web applications in code igniter, main focus on scalling backend REst APi by 30%. 
+
+right I’m looking for a role towards data and ai engineering field,  
+
+General questions 
+---------------------
+
+1) how do you gather business related knowledge at the worksplace if no seniors for reference
+----------------------------------------------------------------------------------------------------------
+
+- gather and learn information from my peers
+- do personal research, reading documentation or any internal resources
+- id also research from industry benchmarks and competitors, to give in more context to my knowledge gaps. 
+
+2) why are you interested in data. 
+----------------------------------------------------------------------------------------------------------
+
+I’ve always preferred making decisions based on facts rather than assumptions. 
+Data removes bias, and that’s why I’m drawn to a career where I can use it to solve real business problems.
+
+
+3) biggest challenges at your previous intern in BASF
+----------------------------------------------------------------------------------------------------------
+
+- Translating complex business requirements into code.
+- For example, rebooking shipment rates involved multiple factors — delays, shipment size, route changes — and their combinations determined a “high rebooking” flag.
+- I solved this by building a custom function to create a factor matrix and match patterns to identify high likelihood cases.
+
+3) If sales dropped 20% last quarter, how would you investigate?
+----------------------------------------------------------------------------------------------------------
+
+- I’d start by analyzing sales data to identify trends by product, region, and customer segment. Then, I’d review related factors like pricing changes, marketing spend, 
+competitor activity, and economic conditions. Finally, I’d combine these insights to pinpoint causes and recommend targeted actions.
+
+4) How would you design a dashboard for executives to track KPIs?
+----------------------------------------------------------------------------------------------------------
+
+- Focus on high-level metrics (e.g., sales, profit margin, growth rate), use clear visuals, enable drill-downs, and keep it simple for quick decision-making.
+
+5) How would you explain a technical concept to a non-technical audience? 
+----------------------------------------------------------------------------------------------------------
+
+- I avoid jargon, use simple analogies, and focus on the “why” before the “how.”
+- For example, I’d explain an ETL pipeline as like preparing a meal—Extract is buying groceries, 
+Transform is washing and cooking them, and Load is serving the meal on the table for everyone to use.
+
+6) Tell me about a time you faced a tight deadline. 
+----------------------------------------------------------------------------------------------------------
+
+I prioritize tasks using the 80/20 principle — I focus on the 20% of activities that deliver 80% of the results, tackling high-impact, high-value tasks first before moving to lower-priority work.
+
+defining KPI metrics that aligns with the business goal 
+analyzing datasets to asnwer business questions  
+analyzing trends and anomalies that would impact sales, cost, profit and customer 
+
+-In BASF, a dashboard deadline was moved up by 3 days. 
+
+- I prioritized critical KPIs first then 
+-  automated some data cleaning in Python, and delivered a functional dashboard on time. 
+- Later, I added the extra features after the launch.
+
+7) Describe a time when you made a mistake and how you corrected it.
+----------------------------------------------------------------------------------------------------------
+
+- I once miscalculated a KPI because I used the wrong aggregation in Power BI. I caught it during a review, 
+fixed the DAX formula, and updated stakeholders immediately. I then created a checklist to avoid similar issues.
+
+8)  Tell me about a time you went above and beyond your responsibilities
+----------------------------------------------------------------------------------------------------------
+
+- At BASF, I volunteered to optimize an ETL pipeline project outside my assigned work. I identified bottlenecks, streamlined data transformations,
+ in data bricks and  reduced processing time significantly, improving overall efficiency
+
+
+Technical questions 
+========================================================
+
+
+9) What KPIs would you track for Foodpanda’s operations team? 
+
+- Delivery time (avg minutes from order to delivery)
+- On-time delivery %
+- Order accuracy rate (correct items delivered)
+- Customer complaints rate
+
+10) How would you validate if a new marketing campaign actually increased sales?
+
+- I’d set up an A/B test: one group receives the campaign and the other doesn’t. I’d track incremental sales, 
+order frequency, and new customer acquisition for both groups, comparing against the baseline.
+ For example, if the test group shows a 10% higher order frequency and 5% higher average basket
+  size without cannibalizing existing orders, that’s strong evidence the campaign worked.
+
+11) How do you handle missing values in a dataset?
+----------------------------------------------------------------------------------------------------------
+Drop rows (if small % of data).
+
+Fill with mean/median/mode (numeric) or most frequent value (categorical).
+
+Forward/Backward fill for time series.
+
+12)  How do you ensure data quality?
+----------------------------------------------------------------------------------------------------------
+Validate data types and formats.
+
+Check for duplicates and missing values.
+
+Compare against source for accuracy.
+
+Apply business rules for consistency.
+
+
+Personal Projects  
+========================================================
+
+
+To challenge commonly held assumptions (e.g., “rural = better quality of life”) with evidence. rural areas have a higher quality of living, and they center their entire livelihood on this notion. 
+
+To practice an end-to-end data product: ETL → modelling → Power BI visualisation → interpretability.
+
+summary 
+----------------------------------------------------------------------------------------------------------
+Household Income Financial Analysis & Prediction (2025–2028) is a dashboard & ai driven platform that measures household financial well-being across Malaysia at national and state levels, 
+forecasts median household income and poverty rate to 2028, hihglighting important metrics likes income growth rate, income inequality, state level income performance. 
+
+findings
+----------------------------------------------------------------------------------------------------------
+
+1) Expenditure share — KL vs rural 
+
+- Households in Kuala Lumpur spend about 50% of their income on living costs, while many rural states spend 60–70%.
+What this means: rural households have far less disposable income and are more vulnerable to shocks.
+Actionable: policymakers should prioritise cost-of-living support and targeted subsidies in high-share states; families should build emergency buffers or seek diversified income.
+
+2) Penang’s paradox — low unemployment, high poverty
+
+Penang has low unemployment (many jobs) but ~20% poverty — 1 in 5 households earn below the national median; Kuala Lumpur’s poverty is ~12%.
+What this means: many Penang jobs are low-paid or informal — employment exists but doesn’t guarantee adequate income.
+Actionable: focus on job quality (wages, contracts, upskilling) rather than just job quantity; individuals should prioritise sectors with higher pay or pursue training.
+
+3) Poverty & income growth — national vs rural pockets
+
+National poverty is falling, but Kelantan, Kedah, and Sabah show stagnation — median household income growth is < 1% there.
+What this means: gains are uneven; some regions are being left behind despite national progress.
+Actionable: direct job-creation and skills programs to those states and monitor progress with the dashboard’s KPIs.
+
+Overall, the data show that where you live matters more than simple urban/rural assumptions — rural households spend a larger share of their income and some regions show stagnant income growth or high poverty despite jobs, so policy and personal choices must focus on income quality and cost-of-living, not just employment counts.
+
+
+expectations for new joiners and how can I achieve that expectations 
+
+“What are the key metrics the data analytics team focuses on to drive business growth at Foodpanda?”
+
+“How is the analytics team structured, and how do they collaborate with marketing, operations, and product teams?”
+
+“Are there opportunities to work on experimentation and A/B testing for product or marketing features?”
+
+and oppurtunity to be involved in AI. 
+
+automate market reaserch - web srapping  
+migrate into cloud crm - 
+
+intro 
+-----------------
+
+I’m a recent fresh graduate with a Bachelor’s degree in Computer Science from,  Universiti Teknologi MARA where i earned first class honours 
+
+I have background experience as a data scientist intern at BASF and as a Fullstack developer at the makeover guys. 
+
+my recent recent Data scientist role, ive work under BASF global supply chain nerve center team, 
+
+where i mainly focus on building end-to-end ETL pipelines and optimized their supply chain data workflows in PySpark 
+and using Power to build interativve dashboard, which have lead to 
+30% cost reduction, improved data accuracy, and reduced latency.
+
+previous to this, interning as a fullstack dev, i build web applications in code igniter, main focus on scalling backend REst APi by 30%. 
+
+right I’m looking for a role towards data and ai engineering field,  
+
+
+why want to join -
+-----------------
+EPOS is the leading POS system provider for singapore & malaysia
+The company’s focus on automation, real-time reporting, and combining data engineering with real business impact, 
+which is exactly what I’m looking for.
+
+
+2) why are you interested in data. 
+----------------------------------------------------------------------------------------------------------
+
+I’ve always preferred making decisions based on facts rather than assumptions. 
+Data removes bias, and that’s why I’m drawn to a career where I can use it to solve real business problems.
+
+6) Tell me about a time you faced a tight deadline. 
+----------------------------------------------------------------------------------------------------------
+
+I prioritize tasks using the 80/20 principle — I focus on the 20% of activities that deliver 80% of the results, 
+tackling high-impact, high-value tasks first before moving to lower-priority work.
+
+defining KPI metrics that aligns with the business goal 
+analyzing datasets to asnwer business questions  
+analyzing trends and anomalies that would impact sales, cost, profit and customer 
+
+-In BASF, a dashboard deadline was moved up by 3 days. 
+
+- I prioritized critical KPIs first then 
+-  automated some data cleaning in Python, and delivered a functional dashboard on time. 
+- Later, I added the extra features after the launch.
+
+
+
+3 stregnth 
+---------------------------
+- Curious 
+- Work ethic 
+- Adaptable 
+
+- Hesitant to ask for help
+- I struggle when objectives are vague,
+- Public speaking nerves
+
+-------------------------------------------------------------
+How would you describe the company culture at EPOS?
+how many team are in the data department, and how many per team
+guidance and training  
+
+work under what team, and what the nature of that team
+interview stages
