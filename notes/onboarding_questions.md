@@ -52,8 +52,15 @@ Example: You find a dashboard that already joins "customers" and "orders" correc
 
 additiona notes 
 
-1) success for 90 days 
-2) subject matter experts 
+1) role clarity and scope
+2) success for 90 days 
 3) whats use cases would fall under my scope and whats the major pain poitns  (REPHRAPSE WHY)
+4) subject matter experts i can refer to
+5) tools and access i need to get 
+6) how does the updates and time zone works 
+7) 
+
+
+
 4) common roadblocks when pushing to prod (user adoption, techstack) 
 5) best solution analyst i can refer to 

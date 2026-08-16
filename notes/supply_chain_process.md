@@ -18,8 +18,7 @@
 *Flow: definition → role → the big framework → core tradeoffs/principles → how it's measured (KPIs, then per-stage KPIs) → a key data concept → the systems that run it → the detailed transaction flows within those systems → hands-on analyst technique → applying it per SCOR stage → glossary.*
 
 # 1. what is supply chain 
-
-
+  
 
 - Moving a product from raw material → factory → warehouse → truck → the customer's door, plus the planning that decides how much moves and when.
 
